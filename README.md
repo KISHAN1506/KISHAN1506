@@ -1,56 +1,124 @@
-<h1 align="center">Kishan Agarwal</h1>
-<h3 align="center">Building strong problem-solving intuition • Exploring ML systems • Shipping real code</h3>
+<div align="center">
 
----
+<h1 align="center">Hi 👋, I'm Kishan Agarwal</h1>
+<h3 align="center">Full Stack Developer • AI/ML Enthusiast • Problem Solver</h3>
 
-### 🚀 What I’m Focused On
-- Solving Data Structures & Algorithms with **deep understanding, not just completion**
-- Strengthening **tree-based problems, decision-making, and optimization**
-- Learning **Machine Learning beyond theory → model evaluation & real use cases**
-- Building projects that **actually solve problems, not just resume fillers**
+<p>
+  <a href="https://linkedin.com/in/kishan-agarwal15">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:ag.kishan02@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://github.com/KISHAN1506">
+    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
 
----
+</div>
 
-### 📈 Current Progress
-- Solved **120+ problems** on LeetCode with consistent practice  
-- Active in contests → improving **speed + pattern recognition**
-- Working on **real-world logic building, not just templates**
+⸻
 
----
+👨‍💻 About Me
 
-### 🧠 What Sets Me Apart
-- I don’t just solve problems → I **analyze patterns and internalize them**
-- I focus on **intuition over memorization**
-- I care about **long-term skill building, not short-term hype**
+* 🎓 B.Tech CSE Student at VIT Vellore
+* 📊 CGPA: 9.21/10
+* 💻 Full Stack Developer (MERN)
+* 🤖 Machine Learning Enthusiast
+* 🏆 Top 21 Finalist — INNOHACK 2026
+* 🧩 250+ LeetCode Problems Solved
+* 📈 LeetCode Rating 1500+
+* ⭐ CodeChef Rating 1400+
 
----
+⸻
 
-### 🔗 Connect With Me
+🚀 Tech Stack
+
+Languages
+
 <p align="left">
-<a href="https://linkedin.com/in/kishan-agarwal15" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,html,css,sql" />
+</p>
+
+Web Development
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,bootstrap" />
+</p>
+
+Tools
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
+
+AI / ML
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=tensorflow" />
+</p>
+
+⸻
+
+📊 GitHub Analytics
+
+<p align="center">
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=KISHAN1506&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KISHAN1506&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=KISHAN1506&theme=tokyonight&hide_border=true"/>
+</p>
+
+⸻
+
+📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KISHAN1506&theme=tokyo-night&hide_border=true"/>
+</p>
+
+⸻
+
+🚀 Featured Projects
+
+StayVia
+
+Property Rental Platform built using Node.js, Express.js, MongoDB, Passport.js, Cloudinary and OpenStreetMap.
+
+LearnPath
+
+AI-powered DSA learning platform built with React, FastAPI, SQLite and JWT Authentication.
+
+⸻
+
+🎯 Competitive Programming
+
+* 250+ LeetCode Problems Solved
+* 1550+ LeetCode Rating
+* 1400+ CodeChef Rating
+* Strong foundation in DSA, OOP, DBMS, OS and Computer Networks
+
+⸻
+
+📫 Connect With Me
+
+<p align="left">
+<a href="mailto:ag.kishan02@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
-<a href="https://www.leetcode.com/kishanagarwal1506" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" height="30" width="40" />
+<a href="https://linkedin.com/in/kishan-agarwal15">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+<a href="https://github.com/KISHAN1506">
+<img src="https://skillicons.dev/icons?i=github"/>
 </a>
 </p>
 
----
+⸻
 
-### 🛠 Tech Stack
-<p align="left">
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,react,nodejs,mongodb,mysql,html,css,git,tensorflow,sklearn" />
-</p>
+<div align="center">
 
----
+Building impactful software one project at a time.
 
-### ⚡ Current Goal
-- Reach **200+ quality DSA problems**
-- Build **1 strong ML + 1 full-stack project** that stands out
-- Get internship-ready with **real skills, not buzzwords**
-
----
-
-### 💡 Philosophy
-> Don’t just solve.  
-> Break it. Understand it. Rebuild it better.
+</div>
