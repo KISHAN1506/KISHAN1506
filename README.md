@@ -22,7 +22,7 @@
 👨‍💻 About Me
 
 * 🎓 B.Tech CSE Student at VIT Vellore
-* 📊 CGPA: 9.21/10
+* 📊 CGPA: 9.28/10
 * 💻 Full Stack Developer (MERN)
 * 🤖 Machine Learning Enthusiast
 * 🏆 Top 21 Finalist — INNOHACK 2026
